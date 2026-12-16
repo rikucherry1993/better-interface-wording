@@ -1,0 +1,13 @@
+{
+  "name": "better-interface-wording",
+  "version": "1.0.0",
+  "description": "Light rules that make Claude's interface text sound like a person wrote it, in English and Chinese",
+  "author": {
+    "name": "rikucherry1993"
+  },
+  "homepage": "https://github.com/rikucherry1993/better-interface-wording",
+  "repository": "https://github.com/rikucherry1993/better-interface-wording",
+  "license": "MIT",
+  "keywords": ["writing", "ux-writing", "microcopy", "ui-text", "english", "chinese"],
+  "icon": ".claude-plugin/icon.png"
+}
