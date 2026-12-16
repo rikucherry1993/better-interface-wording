@@ -2,6 +2,8 @@
 
 # better-interface-wording
 
+[![Claude Plugin](https://img.shields.io/badge/Claude-Plugin-D97757?logo=claude&logoColor=white)](https://claude.ai/customize/plugins/id/54913af4-55ba-49ae-a3a8-293d426c7b51%40anthropic-plugin-directory)
+
 English | [中文](README.zh.md)
 
 A Claude skill of light rules that make interface text sound more like a person talking.

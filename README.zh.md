@@ -2,6 +2,8 @@
 
 # better-interface-wording
 
+[![Claude Plugin](https://img.shields.io/badge/Claude-Plugin-D97757?logo=claude&logoColor=white)](https://claude.ai/customize/plugins/id/54913af4-55ba-49ae-a3a8-293d426c7b51%40anthropic-plugin-directory)
+
 [English](README.md) | 中文
 
 一个 Claude skill：一组轻量规则，让 Claude 写的界面文字更像自然的人说的话。
